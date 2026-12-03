@@ -1,0 +1,47 @@
+{
+  "title": "Lead Dashboard",
+  "description": "Displays Lead metrics (total, new this week, conversion rate, qualified) and a table of the most recent Leads.",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "metrics": {
+          "title": "Metrics",
+          "description": "Lead pipeline metrics.",
+          "lightning:type": "lightning__objectType",
+          "properties": {
+            "totalLeads": {
+              "title": "Total Leads",
+              "description": "Number of Leads.",
+              "lightning:type": "lightning__numberType"
+            },
+            "newLeadsThisWeek": {
+              "title": "New Leads This Week",
+              "description": "Leads created this week.",
+              "lightning:type": "lightning__numberType"
+            },
+            "conversionRate": {
+              "title": "Conversion Rate",
+              "description": "Percent of Leads converted.",
+              "lightning:type": "lightning__numberType"
+            },
+            "qualifiedLeads": {
+              "title": "Qualified Leads",
+              "description": "Leads with Status Working - Contacted.",
+              "lightning:type": "lightning__numberType"
+            }
+          }
+        },
+        "recentLeads": {
+          "title": "Recent Leads",
+          "description": "Most recent Leads, newest first.",
+          "lightning:type": "lightning__listType",
+          "items": {
+            "lightning:type": "@apexClassType/c__GetLeadDashboardAction$RecentLead"
+          }
+        }
+      }
+    }
+  }
+}

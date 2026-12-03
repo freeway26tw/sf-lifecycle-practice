@@ -1,0 +1,182 @@
+{
+  "title": "Lead Detail Card Response",
+  "description": "Response fields from the GetLeadDetailAction invocable action (Response) backing the Lead Detail Card MCP tool.",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": [
+    "mcp"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "isSuccess": {
+      "title": "Success",
+      "description": "Whether the Lead was retrieved.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "errorMessage": {
+      "title": "Error Message",
+      "description": "Error details when the Lead could not be retrieved.",
+      "lightning:type": "lightning__textType"
+    },
+    "firstName": {
+      "title": "First Name",
+      "description": "Lead first name.",
+      "lightning:type": "lightning__textType"
+    },
+    "lastName": {
+      "title": "Last Name",
+      "description": "Lead last name.",
+      "lightning:type": "lightning__textType"
+    },
+    "company": {
+      "title": "Company",
+      "description": "Lead company name.",
+      "lightning:type": "lightning__textType"
+    },
+    "title": {
+      "title": "Title",
+      "description": "Lead job title.",
+      "lightning:type": "lightning__textType"
+    },
+    "email": {
+      "title": "Email",
+      "description": "Lead email address.",
+      "lightning:type": "lightning__textType"
+    },
+    "phone": {
+      "title": "Phone",
+      "description": "Lead phone number.",
+      "lightning:type": "lightning__textType"
+    },
+    "status": {
+      "title": "Status",
+      "description": "Lead status, e.g. Working - Contacted.",
+      "lightning:type": "lightning__textType"
+    },
+    "rating": {
+      "title": "Rating",
+      "description": "Lead rating: Hot, Warm, or Cold.",
+      "lightning:type": "lightning__textType"
+    },
+    "leadSource": {
+      "title": "Lead Source",
+      "description": "Origin of the lead.",
+      "lightning:type": "lightning__textType"
+    },
+    "industry": {
+      "title": "Industry",
+      "description": "Industry the lead company operates in.",
+      "lightning:type": "lightning__textType"
+    },
+    "annualRevenue": {
+      "title": "Annual Revenue",
+      "description": "Annual revenue of the lead company.",
+      "lightning:type": "lightning__numberType"
+    },
+    "createdDate": {
+      "title": "Created Date",
+      "description": "Lead creation date as yyyy-MM-dd.",
+      "lightning:type": "lightning__textType"
+    },
+    "errorType": {
+      "title": "Error Type",
+      "description": "Exception type name when the action failed.",
+      "lightning:type": "lightning__textType"
+    },
+    "leadId": {
+      "title": "Lead Id",
+      "description": "Id of the returned Lead.",
+      "lightning:type": "lightning__textType"
+    },
+    "matchingLeads": {
+      "title": "Matching Leads",
+      "description": "Candidate Leads when the search term matched more than one.",
+      "lightning:type": "lightning__listType"
+    },
+    "annualRevenueLabel": {
+      "title": "Annual Revenue Label",
+      "description": "Annual revenue formatted for display; blank when not set.",
+      "lightning:type": "lightning__textType"
+    },
+    "hasTitle": {
+      "title": "Has Title",
+      "description": "Display flag: whether Title has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasEmail": {
+      "title": "Has Email",
+      "description": "Display flag: whether Email has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasPhone": {
+      "title": "Has Phone",
+      "description": "Display flag: whether Phone has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasStatus": {
+      "title": "Has Status",
+      "description": "Display flag: whether Status has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasRating": {
+      "title": "Has Rating",
+      "description": "Display flag: whether Rating has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasLeadSource": {
+      "title": "Has Lead Source",
+      "description": "Display flag: whether Lead Source has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasIndustry": {
+      "title": "Has Industry",
+      "description": "Display flag: whether Industry has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasAnnualRevenue": {
+      "title": "Has Annual Revenue",
+      "description": "Display flag: whether Annual Revenue has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "hasCreatedDate": {
+      "title": "Has Created Date",
+      "description": "Display flag: whether Created Date has a value.",
+      "lightning:type": "lightning__booleanType"
+    },
+    "fullName": {
+      "title": "Full Name",
+      "description": "Lead first and last name for display.",
+      "lightning:type": "lightning__textType"
+    },
+    "initials": {
+      "title": "Initials",
+      "description": "Lead initials for the avatar.",
+      "lightning:type": "lightning__textType"
+    },
+    "salesforceUrl": {
+      "title": "Salesforce URL",
+      "description": "Link to open the Lead record in Salesforce.",
+      "lightning:type": "lightning__textType"
+    },
+    "statusVariant": {
+      "title": "Status Variant",
+      "description": "Badge variant for Status.",
+      "lightning:type": "lightning__textType"
+    },
+    "ratingVariant": {
+      "title": "Rating Variant",
+      "description": "Badge variant for Rating.",
+      "lightning:type": "lightning__textType"
+    },
+    "subtitle": {
+      "title": "Subtitle",
+      "description": "Display line: Title · Company, or Company alone.",
+      "lightning:type": "lightning__textType"
+    },
+    "ratingLabel": {
+      "title": "Rating Label",
+      "description": "Rating for the badge; Unrated when blank.",
+      "lightning:type": "lightning__textType"
+    }
+  }
+}

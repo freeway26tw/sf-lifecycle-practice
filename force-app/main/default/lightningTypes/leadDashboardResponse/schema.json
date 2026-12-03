@@ -1,0 +1,25 @@
+{
+  "title": "Lead Dashboard Response",
+  "description": "Response fields from the GetLeadDashboardAction invocable action (Response).",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": [
+    "mcp"
+  ],
+  "unevaluatedProperties": false,
+  "properties": {
+    "isSuccess": {
+      "title": "isSuccess",
+      "lightning:type": "lightning__booleanType"
+    },
+    "errorMessage": {
+      "title": "errorMessage",
+      "lightning:type": "lightning__textType"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "description": "Lead metrics and the most recent Leads, from GetLeadDashboardAction.Dashboard.",
+      "lightning:type": "@apexClassType/c__GetLeadDashboardAction$Dashboard"
+    }
+  }
+}

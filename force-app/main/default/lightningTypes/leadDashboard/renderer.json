@@ -1,0 +1,13 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/leadDashboard",
+        "attributes": {
+          "metrics": "{!$attrs.outputValues.dashboard.metrics}",
+          "recentLeads": "{!$attrs.outputValues.dashboard.recentLeads}"
+        }
+      }
+    }
+  }
+}

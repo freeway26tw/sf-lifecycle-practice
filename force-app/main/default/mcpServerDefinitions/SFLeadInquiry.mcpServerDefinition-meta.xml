@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>SF Lead Inquiry</description>
+    <masterLabel>SF Lead Inquiry</masterLabel>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-GetLeadDetailAction</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>GetLeadDetailAction</operation>
+        </apiDefinition>
+        <uiResource>leadDetailCard</uiResource>
+        <descriptionOverride>Shows a Lead detail card (name, company, status, rating, contact info). Look up the Lead by leadId, or by searchTerm with the person name and/or company, e.g. &quot;Akin Kristen&quot;. If several Leads match, ask the user to choose from matchingLeads and call again with its leadId.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>true</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>true</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>GetLeadDetailActionapex_GetLeadDetailAction</toolName>
+        <toolTitle>GetLeadDetailAction</toolTitle>
+    </tools>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-GetLeadDashboardAction</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>GetLeadDashboardAction</operation>
+        </apiDefinition>
+        <uiResource>leadDashboard</uiResource>
+        <descriptionOverride>Shows a dashboard of all Leads: total Leads, new this week, conversion rate, qualified Leads, and a table of the most recent Leads. Use for questions like &quot;show all leads&quot; or &quot;lead overview&quot;. Optional recentLimit sets how many recent Leads to list (default 10, max 50).</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>true</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>true</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>getLeadDashboard</toolName>
+        <toolTitle>Get Lead Dashboard</toolTitle>
+    </tools>
+    <resources>
+        <resourceName>leadDetailCard</resourceName>
+        <resourceUri>ui://widget/lightningType/c__leadDetailCard</resourceUri>
+        <resourceTitle>Lead Detail Card</resourceTitle>
+        <description>Represents a Lead detail card.</description>
+    </resources>
+    <resources>
+        <resourceName>leadDashboard</resourceName>
+        <resourceUri>ui://widget/lightningType/c__leadDashboard</resourceUri>
+        <resourceTitle>Lead Dashboard</resourceTitle>
+        <description>Represents a Lead metrics dashboard with recent Leads.</description>
+    </resources>
+</McpServerDefinition>

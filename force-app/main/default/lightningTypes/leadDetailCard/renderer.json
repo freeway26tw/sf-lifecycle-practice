@@ -1,0 +1,42 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/leadDetailCard",
+        "attributes": {
+          "isSuccess": "{!$attrs.outputValues.isSuccess}",
+          "errorMessage": "{!$attrs.outputValues.errorMessage}",
+          "firstName": "{!$attrs.outputValues.firstName}",
+          "lastName": "{!$attrs.outputValues.lastName}",
+          "company": "{!$attrs.outputValues.company}",
+          "title": "{!$attrs.outputValues.title}",
+          "email": "{!$attrs.outputValues.email}",
+          "phone": "{!$attrs.outputValues.phone}",
+          "status": "{!$attrs.outputValues.status}",
+          "rating": "{!$attrs.outputValues.rating}",
+          "leadSource": "{!$attrs.outputValues.leadSource}",
+          "industry": "{!$attrs.outputValues.industry}",
+          "annualRevenue": "{!$attrs.outputValues.annualRevenue}",
+          "createdDate": "{!$attrs.outputValues.createdDate}",
+          "annualRevenueLabel": "{!$attrs.outputValues.annualRevenueLabel}",
+          "hasTitle": "{!$attrs.outputValues.hasTitle}",
+          "hasEmail": "{!$attrs.outputValues.hasEmail}",
+          "hasPhone": "{!$attrs.outputValues.hasPhone}",
+          "hasStatus": "{!$attrs.outputValues.hasStatus}",
+          "hasRating": "{!$attrs.outputValues.hasRating}",
+          "hasLeadSource": "{!$attrs.outputValues.hasLeadSource}",
+          "hasIndustry": "{!$attrs.outputValues.hasIndustry}",
+          "hasAnnualRevenue": "{!$attrs.outputValues.hasAnnualRevenue}",
+          "hasCreatedDate": "{!$attrs.outputValues.hasCreatedDate}",
+          "fullName": "{!$attrs.outputValues.fullName}",
+          "initials": "{!$attrs.outputValues.initials}",
+          "salesforceUrl": "{!$attrs.outputValues.salesforceUrl}",
+          "statusVariant": "{!$attrs.outputValues.statusVariant}",
+          "ratingVariant": "{!$attrs.outputValues.ratingVariant}",
+          "subtitle": "{!$attrs.outputValues.subtitle}",
+          "ratingLabel": "{!$attrs.outputValues.ratingLabel}"
+        }
+      }
+    }
+  }
+}
