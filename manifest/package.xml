@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>Demo_1</members>
-        <name>AiAuthoringBundle</name>
-    </types>
-    <types>
         <members>apexEmailNotifications</members>
         <name>ApexEmailNotifications</name>
     </types>
@@ -39,11 +35,6 @@
     <types>
         <members>Internal Zone</members>
         <name>Community</name>
-    </types>
-    <types>
-        <members>Voice_https_1781775303752</members>
-        <members>Voice_wss_1781775303752</members>
-        <name>CspTrustedSite</name>
     </types>
     <types>
         <members>standard__AIWorkbench</members>
@@ -81,7 +72,6 @@
     <types>
         <members>Account.Active__c</members>
         <members>Account.CustomerPriority__c</members>
-        <members>Account.Exid__c</members>
         <members>Account.NumberofLocations__c</members>
         <members>Account.SLAExpirationDate__c</members>
         <members>Account.SLASerialNumber__c</members>
@@ -93,13 +83,11 @@
         <members>Case.SLAViolation__c</members>
         <members>Contact.Languages__c</members>
         <members>Contact.Level__c</members>
-        <members>Goal.OrigGoalId__c</members>
         <members>Lead.CurrentGenerators__c</members>
         <members>Lead.NumberofLocations__c</members>
         <members>Lead.Primary__c</members>
         <members>Lead.ProductInterest__c</members>
         <members>Lead.SICCode__c</members>
-        <members>Metric.OrigMetricId__c</members>
         <members>Opportunity.CurrentGenerators__c</members>
         <members>Opportunity.DeliveryInstallationStatus__c</members>
         <members>Opportunity.MainCompetitors__c</members>
@@ -205,7 +193,6 @@
         <members>ContactRequest</members>
         <members>ContentDocument</members>
         <members>ContentVersion</members>
-        <members>ContextAgent</members>
         <members>Contract</members>
         <members>ContractContactRole</members>
         <members>ContractLineItem</members>
@@ -231,7 +218,6 @@
         <members>DataGuidanceStep</members>
         <members>DataGuidanceStepGroup</members>
         <members>DataKitDeploymentLog</members>
-        <members>DataKnowledgeDeepRsrchRpt</members>
         <members>DataKnowledgeRsrchTmpl</members>
         <members>DataKnowledgeSpace</members>
         <members>DataKnowledgeSpcJobRun</members>
@@ -552,20 +538,12 @@
         <name>FlowDefinition</name>
     </types>
     <types>
-        <members>TestMapping</members>
-        <name>FlowValueMap</name>
-    </types>
-    <types>
         <members>DE Default</members>
         <name>HomePageLayout</name>
     </types>
     <types>
         <members>IframeWhiteListUrlSettings</members>
         <name>IframeWhiteListUrlSettings</name>
-    </types>
-    <types>
-        <members>devedapp</members>
-        <name>InstalledPackage</name>
     </types>
     <types>
         <members>Account-Account %28Marketing%29 Layout</members>
@@ -635,7 +613,6 @@
         <members>FeedItem-Feed Item Layout</members>
         <members>FinanceBalanceSnapshot-Finance Balance Snapshot Layout</members>
         <members>FinanceTransaction-Finance Transaction Layout</members>
-        <members>FlowRecord-Flow Layout</members>
         <members>FulfillmentOrder-Fulfillment Order Layout</members>
         <members>FulfillmentOrderItemAdjustment-Fulfillment Order Item Adjustment Layout</members>
         <members>FulfillmentOrderItemTax-Fulfillment Order Item Tax Layout</members>
@@ -739,63 +716,23 @@
         <members>Account.NewLastWeek</members>
         <members>Account.NewThisWeek</members>
         <members>Account.PlatinumandGoldSLACustomers</members>
-        <members>ActivationTarget.All_ActivationTargets</members>
-        <members>ActivationTarget.My_ActivationTargets</members>
-        <members>ActivationTarget.My_MCIS_ActivationTargets</members>
-        <members>ActivationTarget.My_S3_ActivationTargets</members>
-        <members>ActivationTarget.My_SFMC_ActivationTargets</members>
         <members>Activity.AllActivities</members>
         <members>Activity.MyActivities</members>
         <members>Activity.TodaysTasks</members>
         <members>Activity.UpcomingEvents</members>
-        <members>AlternativePaymentMethod.AlternativePaymentMethod</members>
-        <members>AppointmentInvitation.All_AppointmentInvitations</members>
-        <members>AppointmentInvitation.My_AppointmentInvitations</members>
-        <members>ApprovalSubmission.All_ApprovalSubmissions</members>
-        <members>ApprovalSubmission.My_ApprovalSubmissions</members>
-        <members>ApprovalSubmission.Pending_ApprovalSubmissions</members>
-        <members>ApprovalSubmissionDetail.All_ApprovalSubmissionDetails</members>
-        <members>ApprovalWorkItem.All_ApprovalWorkItems</members>
-        <members>ApprovalWorkItem.Assigned_ApprovalWorkItems</members>
         <members>Asset.AllAssets</members>
-        <members>AssetAction.AssetAction</members>
-        <members>AssetActionSource.AssetActionSource</members>
-        <members>AssetStatePeriod.AssetStatePeriod</members>
-        <members>AuthorizationForm.All_AuthorizationForms</members>
-        <members>AuthorizationFormConsent.All_AuthorizationFormConsents</members>
-        <members>AuthorizationFormDataUse.All_AuthorizationFormDataUses</members>
-        <members>AuthorizationFormText.All_AuthorizationFormText</members>
-        <members>BusinessBrand.All_BusinessBrands</members>
-        <members>BuyerGroup.All_Buyer_Groups</members>
-        <members>BuyerGroup.My_Buyer_Groups</members>
         <members>Campaign.AllActiveCampaigns</members>
         <members>Campaign.MyActiveCampaigns</members>
-        <members>CardPaymentMethod.CardPaymentMethod</members>
         <members>Case.AllClosedCases</members>
         <members>Case.AllOpenCases</members>
         <members>Case.MyCases</members>
         <members>Case.MyOpenCases</members>
-        <members>ChangeRequest.AllChangeRequestsDefault</members>
-        <members>CollaborationGroup.All_ChatterGroups</members>
-        <members>CommSubscription.All_CommSubscriptions</members>
-        <members>CommSubscriptionChannelType.All_CommSubscriptionChannelTypes</members>
-        <members>CommSubscriptionConsent.All_CommSubscriptionConsents</members>
-        <members>CommSubscriptionTiming.All_CommSubscriptionTimings</members>
-        <members>ConsumptionSchedule.All_ConsumptionSchedules</members>
-        <members>ConsumptionSchedule.My_ConsumptionSchedules</members>
         <members>Contact.AllContacts</members>
         <members>Contact.BirthdaysThisMonth</members>
         <members>Contact.BulkMessageContacts</members>
         <members>Contact.MyContacts</members>
         <members>Contact.NewLastWeek</members>
         <members>Contact.NewThisWeek</members>
-        <members>ContactPointAddress.All_ContactPointAddresses</members>
-        <members>ContactPointConsent.All_ContactPointConsents</members>
-        <members>ContactPointEmail.All_ContactPointEmails</members>
-        <members>ContactPointPhone.All_ContactPointPhones</members>
-        <members>ContactPointTypeConsent.All_ContactPointTypeConsents</members>
-        <members>ContactRequest.My_ContactRequests</members>
-        <members>ContentDocument.OwnedContentDocuments</members>
         <members>Contract.AllActivatedContracts</members>
         <members>Contract.AllContracts</members>
         <members>Contract.AllDraftContracts</members>
@@ -803,62 +740,12 @@
         <members>Contract.MyActivatedContracts</members>
         <members>Contract.MyDraftContracts</members>
         <members>Contract.MyInApprovalContracts</members>
-        <members>Coupon.ALL_Coupons</members>
-        <members>CreditMemo.mine</members>
-        <members>Customer.All_Customers</members>
-        <members>DataAction.All_DataActions</members>
-        <members>DataActionTarget.All_DataActionTargets</members>
-        <members>DataActionTarget.My_DataActionTargets</members>
-        <members>DataGraph.All_DataGraphs</members>
-        <members>DataLakeObjectInstance.All_DataLakeObjectInstances</members>
-        <members>DataMaskCustomValueLibrary.All_DataMaskCustomValueLibraries</members>
-        <members>DataQueryWorkspace.All_DataQueryWorkspaces</members>
-        <members>DataQueryWorkspace.My_DataQueryWorkspaces</members>
-        <members>DataStream.All_DataStreams</members>
-        <members>DataUseLegalBasis.All_DataUseLegalBases</members>
-        <members>DataUsePurpose.All_DataUsePurposes</members>
-        <members>DigitalWallet.DigitalWallet</members>
-        <members>EngagementChannelType.All_EngagementChannelTypes</members>
-        <members>EngagementChannelWorkType.All_EngagementChannelWorkTypes</members>
-        <members>EngagementChannelWorkType.My_EngagementChannelWorkTypes</members>
-        <members>Entitlement.All_Entitlements</members>
-        <members>Event.MyRecentEvents</members>
-        <members>Event.MyTeamsRecentEvents</members>
-        <members>Event.MyTeamsUpcomingEvents</members>
-        <members>Event.MyUpcomingEvents</members>
-        <members>Event.TodaysAgenda</members>
-        <members>ExtDataShare.All_ExtDataShares</members>
-        <members>ExtDataShareTarget.All_ExtDataShareTargets</members>
-        <members>ExtDataShareTarget.My_ExtDataShareTargets</members>
-        <members>FinanceBalanceSnapshot.mine</members>
-        <members>FinanceTransaction.mine</members>
-        <members>FlowOrchestrationInstance.All_Orchestration_Instances</members>
-        <members>FlowOrchestrationWorkItem.ALL_Open_Work_Items</members>
-        <members>FlowOrchestrationWorkItem.All_Work_Items</members>
-        <members>FulfillmentOrder.all_fulfillment_orders</members>
-        <members>Idea.Ideas_Last_7_Days</members>
-        <members>IdentityResolution.All_IdentityResolutions</members>
-        <members>Incident.AllIncidentsDefault</members>
-        <members>Incident.MyIncidents</members>
-        <members>Individual.All_Individuals</members>
-        <members>Invoice.mine</members>
         <members>Lead.AllOpenLeads</members>
         <members>Lead.MyUnreadLeads</members>
         <members>Lead.TodaysLeads</members>
         <members>Lead.ViewCustom1</members>
         <members>Lead.ViewCustom2</members>
-        <members>LegalEntity.mine</members>
-        <members>Location.all_locations</members>
-        <members>LocationGroup.LocationGroup</members>
-        <members>MarketSegment.All_MarketSegments</members>
-        <members>MarketSegmentActivation.All_MarketSegmentActivations</members>
         <members>MessagingEndUser.BulkMessageMessagingEndUsers</members>
-        <members>MktCalculatedInsight.All_MktCalculatedInsights</members>
-        <members>MktDataTransform.All_MktDataTransforms</members>
-        <members>MktDataTransform.My_MktDataTransforms</members>
-        <members>MktMLModel.All_MktMLModels</members>
-        <members>MktMLModel.My_MktMLModels</members>
-        <members>OperatingHours.All_OperatingHours</members>
         <members>Opportunity.AllOpportunities</members>
         <members>Opportunity.ClosingNextMonth</members>
         <members>Opportunity.ClosingThisMonth</members>
@@ -871,68 +758,12 @@
         <members>Order.AllActivatedOrders</members>
         <members>Order.AllDraftOrders</members>
         <members>Order.AllOrders</members>
-        <members>PartyConsent.All_PartyConsents</members>
-        <members>Payment.Payment</members>
-        <members>PaymentAuthAdjustment.PaymentAuthAdjustment</members>
-        <members>PaymentAuthorization.PaymentAuthorization</members>
-        <members>PaymentGateway.PaymentGateway</members>
-        <members>PaymentGroup.PaymentGroup</members>
-        <members>PaymentLineInvoice.PaymentLineInvoice</members>
-        <members>Pricebook2.All_Pricebooks</members>
-        <members>Problem.AllOpenProblems</members>
-        <members>Problem.AllProblemsDefault</members>
-        <members>ProcessException.all_process_exceptions</members>
         <members>Product2.AllProducts</members>
-        <members>ProductCatalog.All_Product_Catalogs_List_View</members>
-        <members>ProductCategory.All_Product_Categories_List_View</members>
-        <members>ProductCategory.Category_Hierarchy_SM</members>
-        <members>ProductCategory.Org_ProductCategory_Hierarchy</members>
-        <members>Recommendation.All_Recommendations</members>
-        <members>Refund.Refund</members>
-        <members>RefundLinePayment.RefundLinePayment</members>
-        <members>ReturnOrder.All_ReturnOrders</members>
-        <members>ReturnOrder.My_ReturnOrders</members>
-        <members>Scorecard.AllScorecards</members>
-        <members>Scorecard.MyScorecards</members>
-        <members>Seller.All_Sellers</members>
-        <members>ServiceAppointment.All_ServiceAppointments</members>
-        <members>ServiceAppointment.MyPendingAppointments</members>
-        <members>ServiceAppointment.MyScheduledAppointments</members>
-        <members>ServiceContract.All_ServiceContracts</members>
-        <members>ServiceResource.All_ServiceResources</members>
-        <members>ServiceResource.My_ServiceResources</members>
-        <members>ServiceTerritory.All_ServiceTerritories</members>
-        <members>ServiceTerritory.My_ServiceTerritories</members>
-        <members>Shift.All_Shifts</members>
-        <members>Shift.My_Shifts</members>
-        <members>ShiftEngagementChannel.All_ShiftEngagementChannels</members>
-        <members>ShiftEngagementChannel.My_ShiftEngagementChannels</members>
-        <members>ShiftWorkTopic.All_ShiftWorkTopics</members>
-        <members>ShiftWorkTopic.My_ShiftWorkTopics</members>
-        <members>SocialPersona.AllSocialPersonas</members>
         <members>Solution.AllReviewedSolutions</members>
         <members>Solution.AllUnreviewedSolutions</members>
-        <members>Task.CompletedTasks</members>
-        <members>Task.DelegatedTasks</members>
-        <members>Task.OpenTasks</members>
-        <members>Task.OverdueTasks</members>
-        <members>Task.RecurringTasks</members>
-        <members>Task.TodaysTasks</members>
-        <members>Task.UnscheduledTasks</members>
         <members>User.ActiveUsers</members>
         <members>User.AdminUsers</members>
         <members>User.AllUsers</members>
-        <members>VoiceCall.My_VoiceCalls</members>
-        <members>Waitlist.All_Waitlists</members>
-        <members>Waitlist.My_Waitlists</members>
-        <members>WebCart.All_WebCarts</members>
-        <members>WebCart.Owned_WebCarts</members>
-        <members>WorkOrder.All_WorkOrders</members>
-        <members>WorkOrder.My_WorkOrders</members>
-        <members>WorkType.All_WorkTypes</members>
-        <members>WorkType.My_WorkTypes</members>
-        <members>WorkTypeGroup.All_WorkTypeGroups</members>
-        <members>WorkTypeGroup.My_WorkTypeGroups</members>
         <name>ListView</name>
     </types>
     <types>
@@ -966,7 +797,6 @@
         <name>NotificationTypeConfig</name>
     </types>
     <types>
-        <members>Demo1366373453_Permissions</members>
         <members>Experience_Profile_Manager</members>
         <members>sfdcInternalInt__sfdc_chatbot</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
@@ -1078,11 +908,6 @@
         <members>Task.UpdatePriority</members>
         <members>Task.UpdateStatus</members>
         <name>QuickAction</name>
-    </types>
-    <types>
-        <members>Metric.Completion</members>
-        <members>Metric.Progress</members>
-        <name>RecordType</name>
     </types>
     <types>
         <members>ApexDevNet</members>
@@ -1199,7 +1024,6 @@
         <members>ConnectedApp</members>
         <members>Content</members>
         <members>Contract</members>
-        <members>ConversationServiceIntegration</members>
         <members>ConversationalIntelligence</members>
         <members>Currency</members>
         <members>CustomAddressField</members>
@@ -1376,7 +1200,6 @@
         <members>ContactPointConsent</members>
         <members>ContactPointTypeConsent</members>
         <members>ContactRequest</members>
-        <members>ContextAgent</members>
         <members>ConvCoachingRecommendation</members>
         <members>ConvEntryRelatedRecordCopy</members>
         <members>ConversationApiLog</members>
@@ -1390,7 +1213,6 @@
         <members>DataCommCapActvTarget</members>
         <members>DataCommunicationCap</members>
         <members>DataKitDeploymentLog</members>
-        <members>DataKnowledgeDeepRsrchRpt</members>
         <members>DataKnowledgeRsrchTmpl</members>
         <members>DataKnowledgeSpace</members>
         <members>DataKnowledgeSpcJobRun</members>
@@ -1585,7 +1407,6 @@
         <members>AddressCountryCode-it</members>
         <members>AddressCountryCode-ja</members>
         <members>AddressCountryCode-ko</members>
-        <members>AddressCountryCode-nl</members>
         <members>AddressCountryCode-no</members>
         <members>AddressCountryCode-pt_BR</members>
         <members>AddressCountryCode-ru</members>
@@ -1602,7 +1423,6 @@
         <members>AddressStateCode-it</members>
         <members>AddressStateCode-ja</members>
         <members>AddressStateCode-ko</members>
-        <members>AddressStateCode-nl</members>
         <members>AddressStateCode-no</members>
         <members>AddressStateCode-pt_BR</members>
         <members>AddressStateCode-ru</members>
@@ -1672,10 +1492,6 @@
     <types>
         <members>Case.ChangePriorityToHigh</members>
         <name>WorkflowFieldUpdate</name>
-    </types>
-    <types>
-        <members>sfdc_default_ReportExport_Protection_Flow</members>
-        <name>WorkflowFlowAutomation</name>
     </types>
     <version>66.0</version>
 </Package>

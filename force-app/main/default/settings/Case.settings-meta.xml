@@ -12,9 +12,9 @@
     <caseMergeInLightning>false</caseMergeInLightning>
     <closeCaseThroughStatusChange>false</closeCaseThroughStatusChange>
     <defaultCaseFeedLayoutOn>true</defaultCaseFeedLayoutOn>
-    <defaultCaseOwner>epic.6fcc6ee0759d@orgfarm.salesforce.com</defaultCaseOwner>
+    <defaultCaseOwner>epic.00ec0fb16deb@orgfarm.salesforce.com</defaultCaseOwner>
     <defaultCaseOwnerType>User</defaultCaseOwnerType>
-    <defaultCaseUser>epic.6fcc6ee0759d@orgfarm.salesforce.com</defaultCaseUser>
+    <defaultCaseUser>epic.00ec0fb16deb@orgfarm.salesforce.com</defaultCaseUser>
     <emailToCase>
         <enableEmailToCase>false</enableEmailToCase>
     </emailToCase>
