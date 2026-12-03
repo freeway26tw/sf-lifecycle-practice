@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>High_Revenue_Requires_Key_Details</fullName>
+    <active>true</active>
+    <description>年營收達 1,000 萬以上的客戶屬於重點客戶，必須填寫產業別與電話，以便業務與服務團隊後續追蹤。</description>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(AnnualRevenue)),
+  AnnualRevenue &gt;= 10000000,
+  OR(
+    ISPICKVAL(Industry, &quot;&quot;),
+    ISBLANK(Phone)
+  )
+)</errorConditionFormula>
+    <errorDisplayField>AnnualRevenue</errorDisplayField>
+    <errorMessage>年營收達 10,000,000 以上的客戶，必須填寫「產業別 (Industry)」與「電話 (Phone)」。</errorMessage>
+</ValidationRule>
